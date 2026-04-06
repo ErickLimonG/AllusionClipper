@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="./normalize.css" />
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <div id="content">
+      <div id="header-wrapper">
+        <div id="header">
+          <img src="/icon/32.png" alt="Allusion" />
+          <h2>Allusion</h2>
+        </div>
+      </div>
+
+      <div id="preview-img-wrapper">
+        <img src="" id="preview-img" />
+      </div>
+
+      <p id="form-info"></p>
+
+      <p>This extension has been modified by PlayWolfYT</p>
+
+      <label for="tags-input"> Add tags (comma separated): </label>
+      <form id="tag-form" name="tagForm">
+        <!-- TODO: multiple attribute doesn't work, only for type=email??? -->
+        <input
+          placeholder="Type tags here"
+          id="tags-input"
+          list="tags-datalist"
+          name="tags"
+          autofocus
+          type="text"
+        />
+
+        <datalist id="tags-datalist">
+          <!-- Filled with options in popup.js -->
+        </datalist>
+
+        <button type="submit" value="Submit" id="tag-form-submit" title="Save tags in Allusion">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16">
+            <path
+              d="M9.8 20.2a1.3 1.3 0 0 1-1.2-.5l-6.7-7.8A1.6 1.6 0 0 1 2 9.7a1.5 1.5 0 0 1 2.1.2l6.8 7.9a1.5 1.5 0 0 1-.2 2.1 1.6 1.6 0 0 1-.9.3zm-.1 0a1.6 1.6 0 0 1-.9-.3 1.6 1.6 0 0 1-.2-2.1L19.8 4.3a1.7 1.7 0 0 1 2.2-.2 1.6 1.6 0 0 1 .2 2.1L10.9 19.7a1.3 1.3 0 0 1-1.2.5z"
+            />
+          </svg>
+        </button>
+      </form>
+      <span id="submission-status"></span>
+    </div>
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>
